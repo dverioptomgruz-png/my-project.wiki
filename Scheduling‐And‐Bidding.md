@@ -323,12 +323,11 @@ async generateFeedXml(@Param('feedId') feedId: string, @Res() res: Response) {
 ---
 
 ## Чеклист внедрения
-
-- [ ] Добавить поля в schema.prisma (AutoloadItem)
-- [ ] Запустить миграцию Prisma
-- [ ] Обновить createItem / updateItem в autoload.service.ts
-- [ ] Добавить метод generateXmlFeed в autoload.service.ts
-- [ ] Добавить эндпоинт GET /feeds/:feedId/xml
+- [x] Добавить поля в schema.prisma (AutoloadItem) — `c10af75`
+- [ ] Запустить миграцию Prisma (`npx prisma migrate dev --name add_promo_bidding_fields`)
+- [x] Обновить createItem / updateItem в autoload.service.ts — `601e743`
+- [x] Добавить метод generateXmlFeed в autoload.service.ts — `601e743`
+- [x] Добавить эндпоинт GET /feeds/:feedId/xml — `5d68290`
 - [ ] Фронтенд: форма расписания + ставок
 - [ ] Тесты: проверить XML на валидаторе Авито
 
