@@ -328,8 +328,11 @@ async generateFeedXml(@Param('feedId') feedId: string, @Res() res: Response) {
 - [x] Обновить createItem / updateItem в autoload.service.ts — `601e743`
 - [x] Добавить метод generateXmlFeed в autoload.service.ts — `601e743`
 - [x] Добавить эндпоинт GET /feeds/:feedId/xml — `5d68290`
-- [ ] Фронтенд: форма расписания + ставок
+- [x] Frontend: items page with scheduling & bidding UI -- `f66f3b9`
 - [ ] Тесты: проверить XML на валидаторе Авито
+- [x] Fix nginx server_name to 193.42.125.114 -- `a234c45`
+- [ ] Deploy to server: `cd /root/my-project && git pull && docker compose -f docker-compose.production.yml up -d --build`
+- [ ] Run Prisma migration on server: `docker exec backend npx prisma migrate dev --name add_promo_bidding_fields`
 
 ---
 
